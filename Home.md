@@ -18,7 +18,7 @@ Emerald → 64 pieces<br>
 <img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaita_enchant.png" width="320"><br>
 <br>
 With ClickManaita Pickaxe you can enchant you.<br>
-<img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaita_.png" width="320"><br>
+<img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaita_enchant.png" width="320"><br>
 It is reflected in the case of the item with the effect of enchantment.<br>
 For example, Diamond Ore, Lapis lazuli Ore<br>
-<img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaita_sliktouch.png" width="320"><br>
+<img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaita_silktouch.png" width="320"><br>
