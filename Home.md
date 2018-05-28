@@ -22,3 +22,8 @@ With ClickManaita Pickaxe you can enchant you.<br>
 It is reflected in the case of the item with the effect of enchantment.<br>
 For example, Diamond Ore, Lapis lazuli Ore<br>
 <img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaita_silktouch.png" width="320"><br>
+<br>
+ClickManaitaBlock<br>
+<img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaitablock.png" width="320"><br>
+Right-click with items, the items you have will increase.<br>
+<img src="https://github.com/takusan23/ClickManaita/wiki/images/clickmanaitablock_1.png" width="320"><br>
